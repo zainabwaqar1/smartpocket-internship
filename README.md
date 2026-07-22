@@ -1,10 +1,10 @@
 # SmartPocket — Student Budgeting App
-### Product internship portfolio: survey → insight → market → design → build → analytics
+### Product internship portfolio: survey → insight → market → design → analytics → build
 
 SmartPocket is a budgeting app concept for university students living on a fixed monthly
 allowance. Over a one-month internship I took it through a complete product cycle: primary
-research, data analysis, market sizing, competitor analysis, product design, a working
-prototype app, and two analytics dashboards that quantify the problem.
+research, data analysis, market sizing, competitor analysis, product design, two analytics
+dashboards that quantify the problem, and a working prototype app.
 
 ![Power BI dashboard](docs/screenshots/powerbi_dashboard.png)
 
@@ -30,6 +30,12 @@ money before the month ends. In my survey of 9 students:
 | `04-dashboards/` | Excel dashboard (pivot tables, SUMIF-driven KPIs) and Power BI dashboards (DAX measures, cross-filtering) |
 | `05-app/` | Working prototype app — scaffolded with Lovable from my designs, customized in Cursor, with a Supabase backend. See the [smartpocket-finance-hub](https://github.com/zainabwaqar1/smartpocket-finance-hub) repository |
 | `docs/screenshots/` | Dashboard and prototype images used in this README |
+
+## The design
+
+Six app screens designed in Canva, later implemented as the working prototype:
+
+![Prototype screens](docs/screenshots/prototype_screens.png)
 
 ## The dashboards
 
