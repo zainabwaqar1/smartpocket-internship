@@ -35,7 +35,7 @@ money before the month ends. In my survey of 9 students:
 
 Six app screens designed in Canva, later implemented as the working prototype:
 
-![Prototype screens](docs/screenshots/prototype_screens.png)
+<img width="933" height="247" alt="ps" src="https://github.com/user-attachments/assets/4d4e1936-db4d-4126-84f1-c5c76cfa9f10" />
 
 ## The dashboards
 
