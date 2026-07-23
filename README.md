@@ -4,7 +4,7 @@
 SmartPocket is a budgeting app concept for university students living on a fixed monthly
 allowance. Over a one-month internship I took it through a complete product cycle: primary
 research, data analysis, market sizing, competitor analysis, product design, two analytics
-dashboards that quantify the problem, and a working prototype app.
+dashboards that quantify the problem, and a working prototype app (built beyond the internship roadmap).
 
 ![Power BI dashboard](docs/screenshots/powerbi_dashboard.png)
 
