@@ -52,8 +52,8 @@ Headline findings, consistent across Excel and Power BI:
   survey verbatims, and the direct motivation for SmartPocket's weekly budgeting feature
 
 > **Data note:** survey data (9 respondents) is real and anonymized; the 20-student dashboard
-> dataset is modeled to reflect the survey's observed distributions. All figures are in PKR. The
-> final pitch deck in 06-presentation/ presents the complete project.
+> dataset is modeled to reflect the survey's observed distributions. All figures are in PKR.
+
 
 ## Skills demonstrated
 
