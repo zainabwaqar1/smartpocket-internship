@@ -28,7 +28,9 @@ money before the month ends. In my survey of 9 students:
 | `02-market-analysis/` | TAM/SAM/SOM market sizing, competitor analysis (Wallet, Money Manager, YNAB), and freemium revenue model |
 | `03-product-design/` | Product concept, must-have features, user journey, and prototype screens designed in Canva |
 | `04-dashboards/` | Excel dashboard (pivot tables, SUMIF-driven KPIs) and Power BI dashboards (DAX measures, cross-filtering) |
-| `05-app/` | Working prototype app — scaffolded with Lovable from my designs, customized in Cursor, with a Supabase backend. See the [smartpocket-finance-hub](https://github.com/zainabwaqar1/smartpocket-finance-hub) repository |
+| `05-app/` | Working prototype app — scaffolded with Lovable from my designs, customized in Cursor, with a Supabase backend. See the [smartpocket-finance-hub]
+| `06-presentation/` | Final pitch deck presenting the full project (PDF + PowerPoint) |
+(https://github.com/zainabwaqar1/smartpocket-finance-hub) repository |
 | `docs/screenshots/` | Dashboard and prototype images used in this README |
 
 ## The design
