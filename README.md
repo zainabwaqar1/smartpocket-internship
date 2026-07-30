@@ -7,6 +7,8 @@ research, data analysis, market sizing, competitor analysis, product design, two
 dashboards that quantify the problem, and a working prototype app (built beyond the internship roadmap).
 
 ![Power BI dashboard](docs/screenshots/powerbi_dashboard.png)
+<img width="622" height="346" alt="image" src="https://github.com/user-attachments/assets/0551e81e-c0d8-4ccb-bb8d-8b17fb0c3ea4" />
+
 
 ## The problem
 
