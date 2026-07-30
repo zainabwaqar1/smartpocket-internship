@@ -7,7 +7,6 @@ research, data analysis, market sizing, competitor analysis, product design, two
 dashboards that quantify the problem, and a working prototype app (built beyond the internship roadmap).
 
 ![Power BI dashboard](docs/screenshots/powerbi_dashboard.png)
-<img width="622" height="346" alt="image" src="https://github.com/user-attachments/assets/0551e81e-c0d8-4ccb-bb8d-8b17fb0c3ea4" />
 
 
 ## The problem
@@ -53,7 +52,8 @@ Headline findings, consistent across Excel and Power BI:
   survey verbatims, and the direct motivation for SmartPocket's weekly budgeting feature
 
 > **Data note:** survey data (9 respondents) is real and anonymized; the 20-student dashboard
-> dataset is modeled to reflect the survey's observed distributions. All figures are in PKR.
+> dataset is modeled to reflect the survey's observed distributions. All figures are in PKR. The
+> final pitch deck in 06-presentation/ presents the complete project.
 
 ## Skills demonstrated
 
